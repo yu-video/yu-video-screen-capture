@@ -1,6 +1,10 @@
 # yu-video-screen-capture
 Lightweight portable screen and webcam recorder for Windows powered by FFmpeg
 
+Download Latest Version
+
+[https://github.com/yu-video/yu-video-screen-capture/releases/tag/1.1](https://github.com/yu-video/yu-video-screen-capture/releases/tag/1.1)
+
 **Getting Started**
 
 1. Click File to set your output file.
