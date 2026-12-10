@@ -76,3 +76,7 @@ Alternatively, use the Unblock method (one-time action):
 3. When you open the program again, the SmartScreen warning dialog will no longer interrupt.
 
 - If Microsoft Defender SmartScreen or your browser warns about a new or unfamiliar file, please verify the file before running it.
+
+  **Security & Hash Verification**
+- On VirusTotal, Yu Video Screen Capture.exe received a single "moderate Confidence" detection from Elastic (1/70 vendors), which is a false positive common to unsigned independent Windows utilities.
+- SHA-256 (Yu Video Screen Capture.exe): 6d9e2c83f1247fd97679709f97ff90c89ba918824b0036ef0ea07703968f7690
