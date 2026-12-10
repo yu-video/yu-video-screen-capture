@@ -1,8 +1,8 @@
 # yu-video-screen-capture
 Lightweight portable screen and webcam recorder for Windows powered by FFmpeg
-==================================================
+======================
 Yu Video Screen Capture (Portable / Freeware)
-==================================================
+======================
 
 Getting Started
 
@@ -34,16 +34,16 @@ Grant Access Permission: Verify that Stereo Mix is configured to "Allow apps and
 Fix Black Screen Issues (Hardware Acceleration)
 Apps with Hardware Acceleration: If you get a black screen when recording certain apps (e.g., web browsers or media players), please disable "Use graphics acceleration when available" in that app's settings, or change this program's capture source to Desktop.
 
-==================================================
+======================
 Support the Developer
-==================================================
+======================
 If you find Yu Video Screen Capture useful and would like to support future updates, you can buy me a coffee at:
 [https://ko-fi.com/yuvideo](https://ko-fi.com/yuvideo)
 Thank you for your support!
 
-==================================================
+======================
 About the Program
-==================================================
+======================
 - Program Name: Yu Video Screen Capture
 - Software Type: Freeware (Free to use)
 - Platform: Windows 7 SP1 / 8.1 / 10 / 11 (Requires .NET Framework 4.8)
