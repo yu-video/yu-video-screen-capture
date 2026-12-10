@@ -16,7 +16,9 @@ Best: Very sharp, minimal artifacts, moderate CPU (high-detail work)
 Good: Clear image, balanced file size, low CPU (general recording)
 Low: Smallest file, lowest CPU (long sessions or low-spec PCs)
 
-User Guide & Troubleshooting
+<img width="587" height="332" alt="image" src="https://github.com/user-attachments/assets/b5f7b258-9994-46d4-9f6e-49361dfd9a17" />
+
+**User Guide & Troubleshooting**
 
 Video Recording
 Supported Formats: The application can save video recordings in MP4, MOV, or MKV formats.
@@ -43,7 +45,7 @@ About the Program
 - Software Type: Freeware (Free to use)
 - Platform: Windows 7 SP1 / 8.1 / 10 / 11 (Requires .NET Framework 4.8)
 
-Portable Usage
+**Portable Usage**
 1. Extract the .zip file to your preferred folder (e.g., C:\Yu Video Screen Capture\).
 2. Make sure the following files remain in the same folder:
    - Yu Video Screen Capture.exe
@@ -51,12 +53,12 @@ Portable Usage
    - ffplay.exe
 3. Double-click Yu Video Screen Capture.exe to run immediately without installation.
 
-External Binaries Used
+**External Binaries Used**
 - This program calls ffmpeg.exe to process video and audio recording.
 - ffplay.exe displays the webcam video preview before recording.
 - No system modifications or permanent background services are installed on the user's computer.
 
-Notes & Troubleshooting
+**Notes & Troubleshooting**
 - This software is developed as Freeware; users can download and use it for free.
 - The developer has not obtained a developer certificate or digital signature (Code Signing Certificate) for the program files, so the system may warn about unfamiliar or new files.
 
