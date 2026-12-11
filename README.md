@@ -1,82 +1,82 @@
-# yu-video-screen-capture
-Lightweight portable screen and webcam recorder for Windows powered by FFmpeg
+# Yu Video Screen Capture
 
-Download Latest Version
+Lightweight portable screen and webcam recorder for Windows powered by FFmpeg.
 
-[https://github.com/yu-video/yu-video-screen-capture/releases/tag/1.1](https://github.com/yu-video/yu-video-screen-capture/releases/tag/1.1)
+**[Download Latest Version (v1.1)](https://github.com/yu-video/yu-video-screen-capture/releases/tag/1.1)**
 
-**Getting Started**
+![Yu Video Screen Capture](screen%20capture.jpg)
 
-1. Click File to set your output file.
-2. Select a Screen to capture.
-3. Select a Sound Device.
+---
+
+## Getting Started
+
+1. Click **File** to set your output file path and format.
+2. Select a **Screen** (or target window) to capture.
+3. Select a **Sound Device**.
 4. Adjust the video settings as needed, or keep the default settings.
-5. Click Start Rec, or minimize the program and press Alt + Q to start recording
-6. Click Stop Rec, or press Alt + Q to stop recording
+5. Click **Start Rec**, or minimize the program and press `Alt + Q` to start recording.
+6. Click **Stop Rec**, or press `Alt + Q` to stop recording.
 
-Video Quality
-Ultra: Maximum clarity, crisp text, high CPU (high-spec PCs)
-Best: Very sharp, minimal artifacts, moderate CPU (high-detail work)
-Good: Clear image, balanced file size, low CPU (general recording)
-Low: Smallest file, lowest CPU (long sessions or low-spec PCs)
+### Video Quality Presets
 
-<img width="587" height="332" alt="image" src="https://github.com/user-attachments/assets/b5f7b258-9994-46d4-9f6e-49361dfd9a17" />
+| Preset | Description | CPU Usage | Best For |
+| :--- | :--- | :--- | :--- |
+| **Ultra** | Maximum clarity, crisp text | High | High-spec PCs |
+| **Best** | Very sharp, minimal artifacts | Moderate | High-detail work |
+| **Good** | Clear image, balanced file size | Low | General recording |
+| **Low** | Smallest file size | Lowest | Long sessions or low-spec PCs |
 
-**User Guide & Troubleshooting**
+---
 
-Video Recording
-Supported Formats: The application can save video recordings in MP4, MOV, or MKV formats.
-Window Capture Troubleshooting: If capturing a specific Window fails, switch the capture mode to Desktop instead.
-Refreshing Windows: If you open the target window after launching this program, click the Refresh button to update the active windows list.
+## Portable Usage
 
-Audio & Hardware Settings
-Connecting Devices Later: If you plug in an input device after the program is already running (such as a webcam or a microphone), click the "Refresh Hardware" button to detect and update the device list.
-Enable Stereo Mix: To record system audio, ensure that Stereo Mix is enabled under Windows Settings (Sound > All sound devices).
-Grant Access Permission: Verify that Stereo Mix is configured to "Allow apps and Windows to use this device" so the program can access the audio stream.
-
-Fix Black Screen Issues (Hardware Acceleration)
-Apps with Hardware Acceleration: If you get a black screen when recording certain apps (e.g., web browsers or media players), please disable "Use graphics acceleration when available" in that app's settings, or change this program's capture source to Desktop.
-
-Support the Developer
-====
-If you find Yu Video Screen Capture useful and would like to support future updates, you can buy me a coffee at:
-[https://ko-fi.com/yuvideo](https://ko-fi.com/yuvideo)
-Thank you for your support!
-
-About the Program
-===
-- Program Name: Yu Video Screen Capture
-- Software Type: Freeware (Free to use)
-- Platform: Windows 7 SP1 / 8.1 / 10 / 11 (Requires .NET Framework 4.8)
-
-**Portable Usage**
-1. Extract the .zip file to your preferred folder (e.g., C:\Yu Video Screen Capture\).
+1. Extract the `.zip` archive to your preferred folder (e.g., `C:\Yu Video Screen Capture`).
 2. Make sure the following files remain in the same folder:
-   - Yu Video Screen Capture.exe
-   - ffmpeg.exe
-   - ffplay.exe
-3. Double-click Yu Video Screen Capture.exe to run immediately without installation.
+   * `Yu Video Screen Capture.exe`
+   * `ffmpeg.exe`
+   * `ffplay.exe`
+3. Double-click `Yu Video Screen Capture.exe` to run immediately without installation.
 
-**External Binaries Used**
-- This program calls ffmpeg.exe to process video and audio recording.
-- ffplay.exe displays the webcam video preview before recording.
-- No system modifications or permanent background services are installed on the user's computer.
+### External Binaries Used
+* **`ffmpeg.exe`**: Handles video and audio recording and encoding.
+* **`ffplay.exe`**: Displays the live webcam video preview before recording.
+* No system modifications or permanent background services are installed on the user's computer.
 
-**Notes & Troubleshooting**
-- This software is developed as Freeware; users can download and use it for free.
-- The developer has not obtained a developer certificate or digital signature (Code Signing Certificate) for the program files, so the system may warn about unfamiliar or new files.
+---
 
-If you open the program and see the "Windows protected your PC" prompt (from Microsoft Defender SmartScreen) that prevents it from running:
-1. Click "More info" on the warning dialog.
-2. Click "Run anyway" to confirm running the program (one-time action).
+## User Guide & Troubleshooting
 
-Alternatively, use the Unblock method (one-time action):
-1. Before opening the program, right-click "Yu Video Screen Capture.exe" and select "Properties".
-2. On the General tab, check the "Unblock" box near the bottom, then click "OK".
-3. When you open the program again, the SmartScreen warning dialog will no longer interrupt.
+### Video Recording
+* **Supported Formats:** Save video recordings in `MP4`, `MOV`, or `MKV` formats.
+* **Window Capture:** If capturing a specific window fails, switch the capture source to **Desktop** instead.
+* **Refreshing Windows:** If you open a target window after launching the program, click **Refresh** to update the active windows list.
 
-- If Microsoft Defender SmartScreen or your browser warns about a new or unfamiliar file, please verify the file before running it.
+### Audio & Hardware Settings
+* **Connecting Devices Later:** If you plug in a webcam or microphone after launching the program, click **Refresh Hardware** to detect and update the device list.
+* **Enable Stereo Mix:** To record system audio, enable **Stereo Mix** under Windows Settings (`Sound > All sound devices`).
+* **Grant Access Permission:** Ensure **Stereo Mix** is set to *"Allow apps and Windows to use this device"* so the program can capture the audio stream.
 
-  **Security & Hash Verification**
-- On VirusTotal, Yu Video Screen Capture.exe received a single "moderate Confidence" detection from Elastic (1/70 vendors), which is a false positive common to unsigned independent Windows utilities.
-- SHA-256 (Yu Video Screen Capture.exe): 6d9e2c83f1247fd97679709f97ff90c89ba918824b0036ef0ea07703968f7690
+### Fix Black Screen Issues (Hardware Acceleration)
+* If you get a black screen when recording certain apps (such as web browsers or media players), disable **"Use graphics acceleration when available"** in that app's settings, or switch this program's capture source to **Desktop**.
+
+---
+
+## Notes & Security
+
+* **Software Type:** Freeware (free to use).
+* **Platform:** Windows 7 SP1 / 8.1 / 10 / 11 (Requires **.NET Framework 4.8**).
+
+### Windows SmartScreen Warning
+Because the executable is not signed with a commercial Code Signing Certificate, Microsoft Defender SmartScreen may display a *"Windows protected your PC"* prompt on first launch:
+1. Click **More info** on the warning dialog.
+2. Click **Run anyway** to confirm running the program (one-time action).
+
+**Alternative (Unblock via File Properties):**
+1. Before opening the program, right-click `Yu Video Screen Capture.exe` and select **Properties**.
+2. On the **General** tab, check the **Unblock** box at the bottom, then click **OK**.
+
+### Security & Hash Verification
+* **VirusTotal:** `Yu Video Screen Capture.exe` received a single *"Moderate Confidence"* detection from Elastic (`1/70` vendors), a common false positive for unsigned independent Windows utilities.
+* **SHA-256 (`Yu Video Screen Capture.exe`):**
+  ```text
+  6d9e2c83f1247fd97679709f97ff90c89ba918824b0036ef0ea07703968f7690
