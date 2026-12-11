@@ -77,6 +77,14 @@ Because the executable is not signed with a commercial Code Signing Certificate,
 
 ### Security & Hash Verification
 * **VirusTotal:** `Yu Video Screen Capture.exe` received a single *"Moderate Confidence"* detection from Elastic (`1/70` vendors), a common false positive for unsigned independent Windows utilities.
-* **SHA-256 (`Yu Video Screen Capture.exe`):**
-  ```text
-  6d9e2c83f1247fd97679709f97ff90c89ba918824b0036ef0ea07703968f7690
+* **SHA-256 (`Yu Video Screen Capture.exe`):** `6d9e2c83f1247fd97679709f97ff90c89ba918824b0036ef0ea07703968f7690`
+
+---
+
+## Support the Developer
+
+If you find **Yu Video Screen Capture** useful and would like to support future updates, you can buy me a coffee at:
+
+**[https://ko-fi.com/yuvideo](https://ko-fi.com/yuvideo)**
+
+Thank you for your support!
