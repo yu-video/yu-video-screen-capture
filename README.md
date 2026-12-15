@@ -81,10 +81,8 @@ Because the executable is not signed with a commercial Code Signing Certificate,
 
 ---
 
-## Support the Developer
+## Support
 
-If you find **Yu Video Screen Capture** useful and would like to support future updates, you can buy me a coffee at:
+If you find this utility useful, you can support future freeware development here:
 
-**[https://ko-fi.com/yuvideo](https://ko-fi.com/yuvideo)**
-
-Thank you for your support!
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20yu--video-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/yuvideo)
